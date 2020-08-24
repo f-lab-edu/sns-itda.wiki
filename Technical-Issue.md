@@ -7,3 +7,5 @@
 
 
 **2. 여러 대의 서버에 흩어져 있는 세션을 어떻게 관리할 수 있을까**
+
+[☞Click](https://chagokx2.tistory.com/93)
