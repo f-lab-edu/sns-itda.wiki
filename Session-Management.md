@@ -14,3 +14,7 @@
 * Redis
 
 ![Session Management](https://user-images.githubusercontent.com/50859560/103101537-74c57d00-465b-11eb-94f3-19649f09333e.png)
+
+### ✅ 관련 글
+* [2. 여러 대의 서버에 흩어져 있는 세션을 어떻게 관리할 수 있을까?](https://chagokx2.tistory.com/93)
+* [4. 세션 스토리지로 어떤 것이 더 적합한가?2 - Redis VS Memcached](https://chagokx2.tistory.com/95)
