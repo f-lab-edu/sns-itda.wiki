@@ -1,4 +1,5 @@
-## 📁 sns-itda의 전체적인 구조
+## 📁 General Architecture
 
-![Architecture](https://user-images.githubusercontent.com/50859560/103137781-7c465e00-470f-11eb-9581-a563c4b089e9.png)
+![Architecture](https://user-images.githubusercontent.com/50859560/103137857-31791600-4710-11eb-9783-8a03dac3242c.png)
+
 
