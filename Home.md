@@ -11,7 +11,7 @@ Java, Spring Boot, Maven, MyBatis, MySQL, Redis, Jenkins, Docker
 
 - [Application UI](https://github.com/f-lab-edu/sns-itda/wiki/Application-UI)
 - [Architecture](https://github.com/f-lab-edu/sns-itda/wiki/Architecture)
- * [Database Architecture](https://github.com/f-lab-edu/sns-itda/wiki/Database-Architecture)
+    - [Database Architecture](https://github.com/f-lab-edu/sns-itda/wiki/Database-Architecture)
 - [ERD](https://github.com/f-lab-edu/sns-itda/wiki/ERD)
 - [Use Case](https://github.com/f-lab-edu/sns-itda/wiki/Use-Case)
 - [Business Rule](https://github.com/f-lab-edu/sns-itda/wiki/Business-Rule)
