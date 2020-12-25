@@ -16,6 +16,7 @@ Java, Spring Boot, Maven, MyBatis, MySQL, Redis, Jenkins, Docker
 - [Business Rule](https://github.com/f-lab-edu/sns-itda/wiki/Business-Rule)
 - [Technical Issue](https://github.com/f-lab-edu/sns-itda/wiki/Technical-Issue)
 - [Session Management](https://github.com/f-lab-edu/sns-itda/wiki/Session-Management)
+- [Cache Management](https://github.com/f-lab-edu/sns-itda/wiki/Cache-Management)
 
 
 
