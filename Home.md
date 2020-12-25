@@ -5,7 +5,7 @@
 ## 
 
 ### ✅ 사용 기술
-Java, Spring Boot, Maven, MyBatis, MySQL, Redis, Docker
+Java, Spring Boot, Maven, MyBatis, MySQL, Redis, Jenkins, Docker
 
 ## 
 
