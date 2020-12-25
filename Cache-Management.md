@@ -13,7 +13,7 @@ Redis config 파일에서 지정한 `maxmemory`보다 데이터가 많아지면 
 ### ✅ Used Cache Storage
 * Redis
 
-![Session Management](https://user-images.githubusercontent.com/50859560/103101537-74c57d00-465b-11eb-94f3-19649f09333e.png)
+![Cache Management](https://user-images.githubusercontent.com/50859560/103139261-c0d8f600-471d-11eb-912c-791764760477.png)
 
 ### ✅ 관련 글
 * [Spring Cache 적용으로 읽기 작업 성능 향상시키기](https://chagokx2.tistory.com/98)
