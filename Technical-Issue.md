@@ -32,7 +32,7 @@
 [👉Click](https://chagokx2.tistory.com/102)
  
 
-**9. 부하 분산을 위한 Redis 세션 저장소와 캐시 저장소의 분리**
+**9. Redis 성능 향상을 위한 Redis 세션 저장소와 캐시 저장소의 분리**
 [👉Click](https://chagokx2.tistory.com/99)
  
 
