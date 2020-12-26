@@ -4,8 +4,8 @@
 
 ## 
 
-### ✅ 사용 기술
-Java, Spring Boot, Maven, MyBatis, MySQL, Redis, Jenkins, Docker
+### ✅ 사용 기술 및 개발 환경
+Java, Spring Boot, IntelliJ, Maven, MyBatis, MySQL, Redis, Jenkins, Docker
 
 ## 
 
